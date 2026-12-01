@@ -1,0 +1,8 @@
+[
+ {"id":"q01","split":"dev","question":"读书分享什么时候举行，持续多久？","answerable":true,"reference_answer":"每周四19:30举行，持续45分钟。","evidence":[{"source":"example.md","page":1,"quote":"| 读书分享 | 每周四 19:30 | 45 分钟 |"}]},
+ {"id":"q02","split":"dev","question":"修改文档后，要怎样才能检索到更新内容？","answerable":true,"reference_answer":"需要重新建立索引。","evidence":[{"source":"example.md","page":1,"quote":"修改文档后，需要重新建立索引才能检索到更新内容。"}]},
+ {"id":"q03","split":"dev","question":"读书分享的参与者应提前做什么？","answerable":true,"reference_answer":"提前阅读资料，并准备一个问题。","evidence":[{"source":"example.md","page":1,"quote":"参与者提前阅读资料，并准备一个问题"}]},
+ {"id":"q04","split":"dev","question":"扫描图片能直接作为文本资料入库吗？","answerable":true,"reference_answer":"需要先完成文字识别，再提交入库。","evidence":[{"source":"example.md","page":1,"quote":"扫描图片需要先完成文字识别，再提交入库。"}]},
+ {"id":"q05","split":"dev","question":"读书分享的报名费用是多少？","answerable":false,"reference_answer":"资料中没有提供报名费用。","evidence":[]},
+ {"id":"q06","split":"dev","question":"活动场地的具体地址是什么？","answerable":false,"reference_answer":"资料中没有提供活动场地。","evidence":[]}
+]
